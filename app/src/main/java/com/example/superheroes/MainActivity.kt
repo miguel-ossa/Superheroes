@@ -193,10 +193,18 @@ fun HeroListItem(
     }
 }
 
-@Preview(showBackground = true)
+@Preview
 @Composable
 fun SuperHeroesPreview() {
-    SuperheroesTheme {
+    SuperheroesTheme(darkTheme = false) {
+        SuperheroesApp()
+    }
+}
+
+@Preview
+@Composable
+fun SuperHeroesDarkThemePreview() {
+    SuperheroesTheme(darkTheme = true) {
         SuperheroesApp()
     }
 }
